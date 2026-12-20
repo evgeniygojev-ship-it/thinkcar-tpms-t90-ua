@@ -1,4 +1,4 @@
-﻿# Українізація сканера ThinkCar / CR_VII (прошивка V02.49, файли від 2026-11-28)
+﻿# Українізація сканера ThinkCar / CR_VII (прошивка V3.33)
 # Версія набору: 2. Додає окремий пункт «Українська» у меню вибору мови.
 # Використання:  install.bat            - встановити (або оновити версію 1 до 2)
 #                uninstall.bat          - повернути оригінальні файли
@@ -112,8 +112,8 @@ $ukPath = Join-Path $KitDir 'uk_lang.bin'
 if (-not (Test-Path -LiteralPath $ukPath) -or (Sha $ukPath) -ne $UK_BLOCK) { Fail 'Файл uk_lang.bin відсутній або пошкоджений.' }
 
 $dlHash = Sha $DL; $trHash = Sha $TR
-if ($DL_ORIG, $DL_V1, $DL_V2 -notcontains $dlHash) { Fail 'DOWNLOAD.bin іншої версії. Цей набір лише для прошивки V02.49 (2026-11-28).' }
-if ($TR_ORIG, $TR_V1, $TR_V2 -notcontains $trHash) { Fail 'ZK_TR.bin іншої версії. Цей набір лише для прошивки V02.49 (2026-11-28).' }
+if ($DL_ORIG, $DL_V1, $DL_V2 -notcontains $dlHash) { Fail 'DOWNLOAD.bin іншої версії. Цей набір лише для прошивки V3.33.' }
+if ($TR_ORIG, $TR_V1, $TR_V2 -notcontains $trHash) { Fail 'ZK_TR.bin іншої версії. Цей набір лише для прошивки V3.33.' }
 
 # ---- 1. DOWNLOAD.bin -------------------------------------------------------------
 if ($dlHash -eq $DL_V2) { Say 'DOWNLOAD.bin вже версії 2 - пропускаю.' Yellow }
