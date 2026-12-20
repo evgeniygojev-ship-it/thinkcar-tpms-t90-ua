@@ -1,0 +1,8 @@
+# ніколи не публікувати дані конкретного сканера та файли виробника
+Creader.ini
+*.ini
+FIRMWARE/
+VEHICLES/
+HELP/
+UA_BACKUP/
+*.ua_tmp
